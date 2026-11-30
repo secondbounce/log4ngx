@@ -49,7 +49,7 @@ jobs:
 
       - name: Get current tag
         id: get-tag
-        uses: devops-actions/action-get-tag@7121a0d02be4cc926d0866b83de2a62688199687 # v1.0.4
+        uses: devops-actions/action-get-tag@793b0c9c4502c19384a25ca87b7bf1f3f7c05ac5 # v2.0.0
         with:
           node-version: 24
           strip_v: false
